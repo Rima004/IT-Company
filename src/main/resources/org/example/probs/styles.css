@@ -1,0 +1,31 @@
+.table-view{
+-fx-background-color: linear-gradient (#121212 0%, #02b9f5);
+ -fx-border-color:#5ad9bb;
+  -fx-border-radius:5px;
+}
+
+.table-view .column-header,
+.table-view .column-header .filler,
+.table-view .column-header-background .filler {
+   -fx-background-color: linear-gradient(to bottom, #121212 10%, #02b9f5 100%);
+
+
+}
+
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+
+.table-row-cell{
+    -fx-background-color: #121212;
+
+}
+
+
+.table-view .table-cell{
+    -fx-text-fill: white;
+
+}

@@ -1,0 +1,10 @@
+.button{
+-fx-cursor:hand;
+-fx-background-color:#121212;
+-fx-background-radius:50;
+-fx-text-fill:white;
+}
+.button:pressed{
+-fx-background-color:cyan;
+-fx-text-fill:black;
+}

@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.effect.InnerShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.94" prefHeight="600.0" prefWidth="741.0" style="-fx-background-color: #8ba4d6;" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.probs.Controllerr.SecondController">
+  <tabs>
+    <Tab fx:id="Clients" style="-fx-background-color: #121212;" text="Clients">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="600.0" prefWidth="200.0" style="-fx-background-color: #121212;">
+               <children>
+                  <BorderPane layoutX="46.0" layoutY="1.0" prefHeight="521.0" prefWidth="618.0">
+                     <top>
+                        <VBox prefHeight="41.0" prefWidth="600.0" style="-fx-background-color: #3a808a;" BorderPane.alignment="CENTER">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" prefHeight="46.0" prefWidth="618.0" spacing="20.0" style="-fx-background-color: #121212;">
+                                 <children>
+                                    <Button fx:id="Add" minWidth="53.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" opacity="0.94" prefHeight="39.0" prefWidth="53.0" style="-fx-background-color: #121212;">
+                                       <graphic>
+                                          <ImageView fitHeight="34.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../../../ADD(70).png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                                       <opaqueInsets>
+                                          <Insets />
+                                       </opaqueInsets></Button>
+                                    <TextField fx:id="TextSearch" onKeyTyped="#SearchKey" prefHeight="17.0" prefWidth="255.0" promptText="Search" style="-fx-background-color: #121212; -fx-border-color: #00c8ff;" />
+                                    <ImageView fitHeight="34.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@pngwing.com%20(70).png" />
+                                       </image>
+                                    </ImageView>
+                                 </children>
+                                 <effect>
+                                    <InnerShadow choke="0.11" height="35.38" radius="14.572500000000002" width="24.91">
+                                       <color>
+                                          <Color green="0.7843137383460999" blue="1.0" />
+                                       </color>
+                                    </InnerShadow>
+                                 </effect>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </top>
+                     <center>
+                        <TableView fx:id="client" editable="true" items="${controller.data}" prefHeight="373.0" prefWidth="618.0" stylesheets="@styles.css" BorderPane.alignment="CENTER">
+                          <columns>
+                            <TableColumn fx:id="id_client" prefWidth="62.66668450832367" text="id_client" />
+                            <TableColumn fx:id="name" prefWidth="88.00000762939453" text="name" />
+                              <TableColumn fx:id="surname" prefWidth="103.33335876464844" text="surname" />
+                              <TableColumn fx:id="phone" prefWidth="83.33331298828125" text="phone" />
+                              <TableColumn fx:id="address" prefWidth="100.0" text="adress" />
+                              <TableColumn fx:id="edit" prefWidth="101.3333740234375" />
+                          </columns>
+                            <stylesheets>
+                                <URL value="@styles.css" />
+                            </stylesheets>
+                           <effect>
+                              <DropShadow height="39.8" radius="18.595" width="36.58">
+                                 <color>
+                                    <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                                 </color>
+                              </DropShadow>
+                           </effect>
+                        </TableView>
+                     </center>
+                  </BorderPane>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab fx:id="ProductTab" style="-fx-background-color: #121212;" text="Product">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="600.0" prefWidth="501.0" style="-fx-background-color: #121212;">
+               <children>
+                  <AnchorPane prefHeight="40.0" prefWidth="741.0" style="-fx-background-color: #121212;">
+                     <children>
+                        <Button fx:id="AddProduct" layoutX="3.0" layoutY="-1.0" minWidth="47.0" mnemonicParsing="false" onMouseClicked="#AddProduct" prefHeight="40.0" prefWidth="55.0" style="-fx-background-color: #121212;">
+                           <graphic>
+                              <ImageView fitHeight="33.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../../ADD(70).png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                           <effect>
+                              <InnerShadow choke="0.31" height="11.27" radius="3.7775" width="5.84">
+                                 <color>
+                                    <Color green="0.7843137383460999" blue="1.0" />
+                                 </color>
+                              </InnerShadow>
+                           </effect>
+                        </Button>
+                        <TextField fx:id="SerchProduct" layoutX="159.0" layoutY="6.0" onKeyTyped="#SerchProducts" prefHeight="25.0" prefWidth="310.0" promptText="Search" style="-fx-background-color: #121212; -fx-border-color: #00c8ff;" />
+                        <ImageView fitHeight="33.0" fitWidth="40.0" layoutX="472.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@pngwing.com%20(70).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <effect>
+                        <InnerShadow choke="0.09" height="44.18" radius="20.2775" width="38.93">
+                           <color>
+                              <Color green="0.7843137383460999" blue="1.0" />
+                           </color>
+                        </InnerShadow>
+                     </effect></AnchorPane>
+                  <TableView fx:id="Products" editable="true" items="${controller.data_products}" layoutX="159.0" layoutY="40.0" prefHeight="496.0" prefWidth="379.0" stylesheets="@styles.css">
+                    <columns>
+                      <TableColumn fx:id="id_product" prefWidth="70.6666841506958" text="Id_product" />
+                      <TableColumn fx:id="Name" prefWidth="123.9999771118164" text="Name" />
+                        <TableColumn fx:id="Price" prefWidth="94.66667175292969" text="Price" />
+                        <TableColumn fx:id="DeleteProduct" prefWidth="83.33331298828125" />
+                    </columns>
+                     <effect>
+                        <DropShadow height="3.48" radius="11.459999999999999" width="44.36">
+                           <color>
+                              <Color green="0.7843137383460999" blue="1.0" />
+                           </color>
+                           <input>
+                              <InnerShadow choke="0.12" radius="13.4075" width="34.63">
+                                 <color>
+                                    <Color green="0.7843137383460999" blue="1.0" />
+                                 </color>
+                              </InnerShadow>
+                           </input>
+                        </DropShadow>
+                     </effect>
+                  </TableView>
+               </children>
+               <effect>
+                  <InnerShadow choke="0.19" height="15.57" radius="7.285" width="15.57">
+                     <color>
+                        <Color green="0.7843137383460999" blue="1.0" />
+                     </color>
+                  </InnerShadow>
+               </effect></AnchorPane>
+      </content>
+    </Tab>
+      <Tab fx:id="Employee" style="-fx-background-color: #121212;" text="Employee">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: #121212;">
+               <children>
+                  <TableView fx:id="TableEmployee" editable="true" items="${controller.data_employee}" layoutX="-2.0" layoutY="40.0" prefHeight="481.0" prefWidth="743.0" stylesheets="@styles.css">
+                    <columns>
+                      <TableColumn fx:id="id_employee" prefWidth="49.33334493637085" text="ID" />
+                      <TableColumn fx:id="Name_employee" prefWidth="63.999996185302734" text="Name" />
+                        <TableColumn fx:id="Surname_Employee" prefWidth="90.00000762939453" text="Surname" />
+                        <TableColumn fx:id="Address_employee" prefWidth="97.33329772949219" text="Address" />
+                        <TableColumn fx:id="Phone_employee" prefWidth="68.00006103515625" text="Phone" />
+                        <TableColumn fx:id="Department_employee" prefWidth="193.33328247070312" text="Deapartment" />
+                        <TableColumn fx:id="Commission_employee" prefWidth="78.66668701171875" text="Commission " />
+                        <TableColumn fx:id="Delete_employee" prefWidth="95.33331298828125" />
+                    </columns>
+                     <effect>
+                        <Glow level="0.14">
+                           <input>
+                              <InnerShadow choke="0.08" height="26.84" radius="11.46">
+                                 <color>
+                                    <Color green="0.7843137383460999" blue="1.0" />
+                                 </color>
+                              </InnerShadow>
+                           </input>
+                        </Glow>
+                     </effect>
+                  </TableView>
+                  <AnchorPane prefHeight="42.0" prefWidth="744.0" style="-fx-background-color: #121212;">
+                     <children>
+                        <Button fx:id="Add_Employee" layoutX="3.0" layoutY="-1.0" minWidth="47.0" mnemonicParsing="false" onMouseClicked="#Add_employees" prefHeight="40.0" prefWidth="55.0" style="-fx-background-color: #121212;">
+                           <graphic>
+                              <ImageView fitHeight="33.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../../ADD(70).png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                           <effect>
+                              <Glow level="0.09">
+                                 <input>
+                                    <InnerShadow choke="0.15" height="17.11" radius="4.75" width="3.89">
+                                       <color>
+                                          <Color green="0.7843137383460999" blue="1.0" />
+                                       </color>
+                                    </InnerShadow>
+                                 </input>
+                              </Glow>
+                           </effect>
+                        </Button>
+                        <TextField fx:id="SearchEmployee" layoutX="126.0" layoutY="7.0" onKeyTyped="#SearchEmployee" prefHeight="25.0" prefWidth="330.0" promptText="Search" style="-fx-background-color: #121212; -fx-border-color: #00c8ff;">
+                           <effect>
+                              <Glow level="0.21" />
+                           </effect></TextField>
+                        <ImageView fitHeight="33.0" fitWidth="40.0" layoutX="468.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@pngwing.com%20(70).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <effect>
+                        <InnerShadow choke="0.27" height="48.67" radius="23.835" width="48.67">
+                           <color>
+                              <Color green="0.7843137383460999" blue="1.0" />
+                           </color>
+                        </InnerShadow>
+                     </effect>
+                  </AnchorPane>
+               </children></AnchorPane>
+        </content>
+      </Tab>
+      <Tab style="-fx-background-color: #121212;" text="Contract">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: #121212;">
+               <children>
+                  <AnchorPane prefHeight="42.0" prefWidth="744.0" style="-fx-background-color: #121212;">
+                     <children>
+                        <Button fx:id="Add_contract" layoutX="3.0" layoutY="-1.0" minWidth="47.0" mnemonicParsing="false" onMouseClicked="#Add_Contracts" prefHeight="40.0" prefWidth="55.0" style="-fx-background-color: #121212;">
+                           <graphic>
+                              <ImageView fitHeight="33.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../../ADD(70).png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <TextField fx:id="SearchContract" layoutX="126.0" layoutY="6.0" onKeyTyped="#SearchEmployee" prefHeight="25.0" prefWidth="385.0" promptText="Search" style="-fx-background-color: #121212; -fx-border-color: #00c8ff;" />
+                        <ImageView fitHeight="33.0" fitWidth="40.0" layoutX="530.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@pngwing.com%20(70).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <effect>
+                        <InnerShadow choke="0.09" height="39.5" radius="17.06" width="30.74">
+                           <color>
+                              <Color green="0.7843137383460999" blue="1.0" />
+                           </color>
+                        </InnerShadow>
+                     </effect>
+                  </AnchorPane>
+                  <TableView fx:id="Contracts" items="${controller.data_contract}" layoutX="94.0" layoutY="42.0" prefHeight="500.0" prefWidth="553.0" style="-fx-background-color: #121212;" stylesheets="@styles.css">
+                    <columns>
+                      <TableColumn fx:id="Number_contract" prefWidth="57.777785778045654" text="number" />
+                      <TableColumn fx:id="Developer" prefWidth="93.55554580688477" text="Developer" />
+                        <TableColumn fx:id="Contract_product" prefWidth="75.0" text="Product" />
+                        <TableColumn fx:id="Contract_client" prefWidth="96.66670227050781" text="Client" />
+                        <TableColumn fx:id="Date_contract" prefWidth="75.0" text="Date" />
+                        <TableColumn fx:id="Summa_contract" prefWidth="75.0" text="Summa" />
+                        <TableColumn fx:id="Delete_Contract" prefWidth="68.00006103515625" />
+                    </columns>
+                     <effect>
+                        <InnerShadow choke="0.17" height="58.47" radius="28.612499999999997" width="57.98">
+                           <color>
+                              <Color green="0.7843137383460999" blue="1.0" />
+                           </color>
+                           <input>
+                              <DropShadow height="20.51" radius="20.2" width="62.29">
+                                 <color>
+                                    <Color green="0.7843137383460999" blue="1.0" />
+                                 </color>
+                              </DropShadow>
+                           </input>
+                        </InnerShadow>
+                     </effect>
+                  </TableView>
+               </children>
+            </AnchorPane>
+        </content>
+      </Tab>
+      <Tab style="-fx-background-color: #121212;" text="Bills">
+         <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <AnchorPane prefHeight="42.0" prefWidth="744.0" style="-fx-background-color: #121212;" styleClass="bills_Pane">
+                     <children>
+                        <TextField fx:id="SearchFinance" layoutX="14.0" layoutY="8.0" onKeyTyped="#SearchFinances" prefHeight="25.0" prefWidth="330.0" promptText="Search" style="-fx-background-color: #121212; -fx-border-color: #02b9f5;" styleClass="searchbar" />
+                        <ImageView fitHeight="33.0" fitWidth="40.0" layoutX="356.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true" styleClass="loops">
+                           <image>
+                              <Image url="@pngwing.com%20(70).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <effect>
+                        <InnerShadow height="39.55" radius="19.035" width="38.59">
+                           <color>
+                              <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                           </color>
+                        </InnerShadow>
+                     </effect>
+                  </AnchorPane>
+                  <TableView fx:id="TableFinances" items="${controller.data_finances}" layoutY="42.0" prefHeight="600.0" prefWidth="743.0" style="-fx-background-color: #121212;" stylesheets="@styles.css">
+                     <columns>
+                        <TableColumn fx:id="FinancesName" prefWidth="90.00000250339508" text="Name" />
+                        <TableColumn fx:id="FinancesSurname" prefWidth="99.99999237060547" text="Surname" />
+                        <TableColumn fx:id="FinancesCommision" prefWidth="85.33332824707031" text="Comission" />
+                        <TableColumn fx:id="FinancesContracts" prefWidth="90.666748046875" text="Contracts" />
+                        <TableColumn fx:id="FinancesTotalIncome" prefWidth="95.33331298828125" text="Total Income" />
+                        <TableColumn fx:id="FinancesAvgIncome" prefWidth="110.66659545898438" text="Average Income" />
+                        <TableColumn fx:id="FinancesMaxIncome" prefWidth="184.66668701171875" text="Maximal Income" />
+                     </columns>
+                     <effect>
+                        <InnerShadow choke="0.21" height="26.84" radius="29.4675" width="93.03">
+                           <color>
+                              <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                           </color>
+                        </InnerShadow>
+                     </effect>
+                  </TableView>
+               </children>
+            </AnchorPane>
+         </content>
+      </Tab>
+      <Tab fx:id="Departmets" style="-fx-background-color: #121212;" text="Department">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: #121212;">
+               <children>
+                  <TableView fx:id="Department" editable="true" items="${controller.data_departments}" layoutX="123.0" layoutY="40.0" prefHeight="600.0" prefWidth="433.0" style="-fx-background-color: #121212;" stylesheets="@styles.css">
+                    <columns>
+                      <TableColumn fx:id="id_department" prefWidth="46.66675567626953" text="ID" />
+                      <TableColumn fx:id="Name_department" prefWidth="115.99998474121094" text="Name" />
+                        <TableColumn fx:id="ComboxManager" prefWidth="170.00006103515625" text="Manager" />
+                        <TableColumn fx:id="DeleteDepartment" prefWidth="95.33328247070312" />
+                    </columns>
+                     <effect>
+                        <InnerShadow choke="0.13" height="42.41" radius="37.25" width="108.59">
+                           <color>
+                              <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                           </color>
+                           <input>
+                              <DropShadow height="182.98" radius="82.1275" width="147.53">
+                                 <color>
+                                    <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                                 </color>
+                              </DropShadow>
+                           </input>
+                        </InnerShadow>
+                     </effect>
+                  </TableView>
+                  <AnchorPane prefHeight="40.0" prefWidth="741.0" style="-fx-background-color: #121212;">
+                     <children>
+                        <Button layoutX="3.0" layoutY="-1.0" minWidth="47.0" mnemonicParsing="false" onMouseClicked="#Add_Department" prefHeight="40.0" prefWidth="55.0" style="-fx-background-color: #121212;">
+                           <graphic>
+                              <ImageView fitHeight="33.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../../ADD(70).png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                           <effect>
+                              <InnerShadow choke="0.16" height="22.95" radius="10.4875">
+                                 <color>
+                                    <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                                 </color>
+                              </InnerShadow>
+                           </effect>
+                        </Button>
+                        <TextField fx:id="SearchDepartmnet" layoutX="156.0" layoutY="6.0" onKeyTyped="#SerachDepartment" prefHeight="25.0" prefWidth="297.0" promptText="Search" style="-fx-background-color: #121212; -fx-border-color: #02b9f5;" />
+                        <ImageView fitHeight="33.0" fitWidth="40.0" layoutX="475.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@pngwing.com%20(70).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <effect>
+                        <InnerShadow choke="0.26" height="48.25" radius="26.545" width="59.93">
+                           <color>
+                              <Color red="0.007843137718737125" green="0.7254902124404907" blue="0.9607843160629272" />
+                           </color>
+                        </InnerShadow>
+                     </effect>
+                  </AnchorPane>
+               </children></AnchorPane>
+        </content>
+      </Tab>
+  </tabs>
+   <effect>
+      <InnerShadow choke="0.2" height="60.0" radius="29.5" width="60.0">
+         <color>
+            <Color green="0.7843137383460999" blue="1.0" />
+         </color>
+      </InnerShadow>
+   </effect>
+</TabPane>
